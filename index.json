@@ -1354,6 +1354,184 @@
      6458.183
     ]
    }
+  },
+  {
+   "id": "judges",
+   "title": "Judges",
+   "of": 21,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 356.74,
+     "reads_sha256": "2284086cd88f0e4fb3e96bfcd91958d29c2fc0e86bb09b48191856f8d9cb33a5"
+    },
+    {
+     "n": 2,
+     "seconds": 249.91,
+     "reads_sha256": "25034af7000147d530612fe8240c1f5c017032c0ce8fa126794c52856e6547f8"
+    },
+    {
+     "n": 3,
+     "seconds": 322.99,
+     "reads_sha256": "4d6f72dfcd9225f3e2ccb669eaf5836d06a77bd6349b0e2623fab5eee123be3b"
+    },
+    {
+     "n": 4,
+     "seconds": 271.56,
+     "reads_sha256": "b6bfac01ba9f7536b54537a405307e35383e03e8357b8002cb0ec3d4cd3ce258"
+    },
+    {
+     "n": 5,
+     "seconds": 266.52,
+     "reads_sha256": "5b67d289195aaafdfad75308f7c92046a28dad93e41be796424d6961937d11fb"
+    },
+    {
+     "n": 6,
+     "seconds": 444.97,
+     "reads_sha256": "e3ef793cf4b9dc880fc2609fbdf5332f77c18ded87fe08149a9ee989481ac253"
+    },
+    {
+     "n": 7,
+     "seconds": 329.14,
+     "reads_sha256": "099cf3e472eb062020db4f7fbfa64b1ce995b086869d971d8e82450e7a7222cc"
+    },
+    {
+     "n": 8,
+     "seconds": 356.77,
+     "reads_sha256": "b0afb55ebbe64501af48b55fa45b615098465dc3fda670f1bdd25affbf4060a3"
+    },
+    {
+     "n": 9,
+     "seconds": 587.7,
+     "reads_sha256": "9f2cc2c6875b6027c837f12d991e218b5e7d9d629d0a2b82ed68a24708fe5e6e"
+    },
+    {
+     "n": 10,
+     "seconds": 182.66,
+     "reads_sha256": "23c0fc1245eee6a1df8a097f5a0331f4fbc2b314ea1ef1df57f34c78f2d6ad92"
+    },
+    {
+     "n": 11,
+     "seconds": 430.89,
+     "reads_sha256": "a48f2e2b96a634ce389671fa3f70f95bab0b735e5ca7ab3012c425bf723b1528"
+    },
+    {
+     "n": 12,
+     "seconds": 156.16,
+     "reads_sha256": "d0a6e99dadd9a166653406b15e0c0cb120194386866b582afad0eed26cb42c18"
+    },
+    {
+     "n": 13,
+     "seconds": 250.25,
+     "reads_sha256": "237acb4e0a1a797a35c8ab7ec33e1eb341dd13cd324a6beab598ee0c3dfdde45"
+    },
+    {
+     "n": 14,
+     "seconds": 226.07,
+     "reads_sha256": "00b4327af8b2d5232c4ba3dfc5eb05cbe3fd07a9091faf624e7e411cf78f9155"
+    },
+    {
+     "n": 15,
+     "seconds": 217.6,
+     "reads_sha256": "8710fbee4eb51fd1c4ba2580bb81cb5263a202589e0a2f3036b822456f943898"
+    },
+    {
+     "n": 16,
+     "seconds": 372.97,
+     "reads_sha256": "b895e38d8aa15741f74e9be3f1704e0fea03b1599b2b57ead0b26929b623ac71"
+    },
+    {
+     "n": 17,
+     "seconds": 128.68,
+     "reads_sha256": "646818f9b882bd5eb76c1e3a4ffd49ec0e9981c7849311d9459d73f0259b3aab"
+    },
+    {
+     "n": 18,
+     "seconds": 355.73,
+     "reads_sha256": "bf0b8316837edf6c782ee8ff816488f1d5380ac50954af8050ec67e749781e19"
+    },
+    {
+     "n": 19,
+     "seconds": 352.23,
+     "reads_sha256": "2254fae3c3efbb1aab3b2eb1b7fe402dc0d173e7fefece1c28d5b04e9a21a209"
+    },
+    {
+     "n": 20,
+     "seconds": 506.67,
+     "reads_sha256": "e1c8cb2a98289ff729921ea54201ba0d3bfc0e66a99f0f0d53eb2380af346aeb"
+    },
+    {
+     "n": 21,
+     "seconds": 256.44,
+     "reads_sha256": "02745ae3c9b16f15dd22296377f4f5c4bf5afd566076221fb17e23fa4886e8fe"
+    }
+   ],
+   "whole": {
+    "seconds": 6622.657,
+    "bytes": 19279995,
+    "sha256": "4d32506099496c0a08bb7f1a0b40fc82383de6e9ce33645292f6caf994aebfc9",
+    "from": [
+     0,
+     356.744,
+     606.655,
+     929.644,
+     1201.207,
+     1467.726,
+     1912.697,
+     2241.836,
+     2598.609,
+     3186.313,
+     3368.976,
+     3799.867,
+     3956.023,
+     4206.272,
+     4432.339,
+     4649.941,
+     5022.914,
+     5151.592,
+     5507.322,
+     5859.555,
+     6366.222
+    ]
+   }
+  },
+  {
+   "id": "ruth",
+   "title": "Ruth",
+   "of": 4,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 217.36,
+     "reads_sha256": "789dc349e3bf5bea045eec32807a2bdaf76ce885f1e2ad3289ddf1e5819947d4"
+    },
+    {
+     "n": 2,
+     "seconds": 255.2,
+     "reads_sha256": "b3ec38aaa290b7ea01c819d56ae2696f895c903fc7b88d9e7e028f244cc548b6"
+    },
+    {
+     "n": 3,
+     "seconds": 168.75,
+     "reads_sha256": "42c58a0ddabc2fc9466cab4a2d06a47f1ecfb68e288857e8b13cf49b3c02da05"
+    },
+    {
+     "n": 4,
+     "seconds": 218.44,
+     "reads_sha256": "030029deea030ac5154d356037b40ffbb5f4b92ba42bba27ef0df477b48b1520"
+    }
+   ],
+   "whole": {
+    "seconds": 859.745,
+    "bytes": 2497035,
+    "sha256": "26547cc7a07e58c25e0e004d178cf1dd1212945f61e6719c58c34e27af18111d",
+    "from": [
+     0,
+     217.359,
+     472.561,
+     641.309
+    ]
+   }
   }
  ]
 }
