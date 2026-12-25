@@ -2610,6 +2610,332 @@
      11556.581
     ]
    }
+  },
+  {
+   "id": "jeremiah",
+   "title": "Jeremiah",
+   "of": 52,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 182.28,
+     "reads_sha256": "f907a8551083dfcf3f15b4b79351534678175b0d7f60e4026a661c1f19a6d176"
+    },
+    {
+     "n": 2,
+     "seconds": 348.11,
+     "reads_sha256": "40d9e22c0bff7c75e4e7c26d00104c19878a9b1d3bbe6d96ce7b581c7cb2fbc2"
+    },
+    {
+     "n": 3,
+     "seconds": 271.01,
+     "reads_sha256": "9a943d714e9c14c03f9acd4c81445036f5ec0a66d32d8e2eaf3fa82cbf8e1d92"
+    },
+    {
+     "n": 4,
+     "seconds": 276.86,
+     "reads_sha256": "7e39846a5bd2c4459d1eed7a1093cd8d318dbfd302f5df7ed850e986f65800e7"
+    },
+    {
+     "n": 5,
+     "seconds": 289.03,
+     "reads_sha256": "0bfe7973403b7c2f32afe89647931ce3c01f37b0d6cc5a9babb5a1c787fbb22f"
+    },
+    {
+     "n": 6,
+     "seconds": 272.82,
+     "reads_sha256": "b43642571baf6fb5e243ccd349bb9b0c0b14b11d8290c60b88ba4294ab667b79"
+    },
+    {
+     "n": 7,
+     "seconds": 359.21,
+     "reads_sha256": "7c28a6c396dbaad570f52c95470d17526923cdb0e8c4dd4c3f883ecc2336e956"
+    },
+    {
+     "n": 8,
+     "seconds": 235.73,
+     "reads_sha256": "a0f4eeeed9527393fdc2090ff51aed0c557f5011a56d612112ea5226e2d34b72"
+    },
+    {
+     "n": 9,
+     "seconds": 248.76,
+     "reads_sha256": "fdf01972ab2031dbe79e465e91c32dcf6e668dc866c001b7082de0e32b4fb96d"
+    },
+    {
+     "n": 10,
+     "seconds": 214.35,
+     "reads_sha256": "a5037f1806dd1a257a3e708408a278595b3bac3ed067cad34e547efe92480308"
+    },
+    {
+     "n": 11,
+     "seconds": 257.77,
+     "reads_sha256": "15951d739c3fc26f05efd77085e5f72267d30a85afb3b114d70bb96335d868a1"
+    },
+    {
+     "n": 12,
+     "seconds": 174.17,
+     "reads_sha256": "69f70002345b15c390b2e20ccf5564743cebe9150fddd83b2415065a22fd1494"
+    },
+    {
+     "n": 13,
+     "seconds": 257.28,
+     "reads_sha256": "b3dc8fd9d7e12ec9117b7137fd51567c38f3d8d153e7c297a4d1a87e887e3459"
+    },
+    {
+     "n": 14,
+     "seconds": 232.64,
+     "reads_sha256": "ffadc458190fcb60ffddb1f53881144248c48d78386717d84df85f22dcf18119"
+    },
+    {
+     "n": 15,
+     "seconds": 214.34,
+     "reads_sha256": "791fd5821130d52ca0f8f1e022ca9d3c89f7ffdb3388e193d54b1b403d0eb1af"
+    },
+    {
+     "n": 16,
+     "seconds": 239.6,
+     "reads_sha256": "e6ebbed35cb5def2ce2a8095f6d54671ca32682bced9bba42635b0056fb2a6c1"
+    },
+    {
+     "n": 17,
+     "seconds": 275.72,
+     "reads_sha256": "b2ae1404202be98602416c6027affe4b4b20bed3bb21e902fabb4f229ddc481e"
+    },
+    {
+     "n": 18,
+     "seconds": 218.6,
+     "reads_sha256": "029d8ed25cbf016cb226c0547178e0f24c51afd535fdd5d34db8ee99744a7494"
+    },
+    {
+     "n": 19,
+     "seconds": 188.04,
+     "reads_sha256": "7494881ac28db0dee5b1204211b227d22d549cd291df9a9fd28b054b3abbbb09"
+    },
+    {
+     "n": 20,
+     "seconds": 192.66,
+     "reads_sha256": "52597179c65c1797f2e08b374b1c930750e8bdd3dc3072b9ee36128c4930a1cf"
+    },
+    {
+     "n": 21,
+     "seconds": 163.19,
+     "reads_sha256": "92ef8e34cffedd45cb497f0e8a7d0d996f2a5d6381a3081d2452cf00021b7854"
+    },
+    {
+     "n": 22,
+     "seconds": 296.02,
+     "reads_sha256": "b667caadfb4daa5d39127c59836bf29b3166f71d32f633350233c0287f3128e0"
+    },
+    {
+     "n": 23,
+     "seconds": 399.81,
+     "reads_sha256": "a99c85166cd3a665c278326c22b08a6f28e839ea8e3cfc4ce4e4863b9deea0a3"
+    },
+    {
+     "n": 24,
+     "seconds": 125.46,
+     "reads_sha256": "5e0a7d512c5c6005d49bc342b954e2ad3f7066a8e3733a02e2d97ccdec417264"
+    },
+    {
+     "n": 25,
+     "seconds": 399.22,
+     "reads_sha256": "b30f802dec39a35a921a9985837bebdd799744748876625b4bf4a8cc6abd9523"
+    },
+    {
+     "n": 26,
+     "seconds": 284.45,
+     "reads_sha256": "0a44062448a4117379f933fc91b572c0431cd92f5dd55cdb3da64caa8cd9efd8"
+    },
+    {
+     "n": 27,
+     "seconds": 265.89,
+     "reads_sha256": "e8142d6f5bb0d05e6aea4dfd3ef8b84195dd39b88251eac746f4bacc15f9a025"
+    },
+    {
+     "n": 28,
+     "seconds": 194.67,
+     "reads_sha256": "6f0fc56300a55221504ff3b82b509f6a7ea723cd98da6df59beaf4f9d9f25a92"
+    },
+    {
+     "n": 29,
+     "seconds": 357.05,
+     "reads_sha256": "ccaee641c0ce362ffbfc54ea77b4eb8b022dcb1e3321708e1000a828ae314cf2"
+    },
+    {
+     "n": 30,
+     "seconds": 223.94,
+     "reads_sha256": "db074cd190bbee1d18b78bec08a8ed3e0879667e120c099e4580eed18ed48a5d"
+    },
+    {
+     "n": 31,
+     "seconds": 409.28,
+     "reads_sha256": "8b025cfbcafc5a22a419b387e3a06e520571bc780c7d02f5983beff86a0b7507"
+    },
+    {
+     "n": 32,
+     "seconds": 500.27,
+     "reads_sha256": "ce779e14bb215b6b12a6a4c773cdc65ccfc2a3f16fd9784936a8328a052febca"
+    },
+    {
+     "n": 33,
+     "seconds": 270.14,
+     "reads_sha256": "c49b6200ea47c0322434dc11e5a04dbe5a1c3e04307adaaab07aa5d8394e9cbe"
+    },
+    {
+     "n": 34,
+     "seconds": 282.03,
+     "reads_sha256": "318226c71ff839d04f3a106a988c92a75969c25ba72bb642e279c6355657f4f9"
+    },
+    {
+     "n": 35,
+     "seconds": 238.7,
+     "reads_sha256": "52220999266e88eac85a37eccb5177762bf1cc3d8e4f21965d1b00f1c5eaaf9a"
+    },
+    {
+     "n": 36,
+     "seconds": 403.05,
+     "reads_sha256": "1ebe8f086452e0c73af0ccdd49bb23ed2344ed68eae460d862195ac270fa6ce1"
+    },
+    {
+     "n": 37,
+     "seconds": 227.63,
+     "reads_sha256": "f8319979ccf3eb32fadecbc23de4851f27dec3b3752d20a746d438d32dea72f2"
+    },
+    {
+     "n": 38,
+     "seconds": 350.98,
+     "reads_sha256": "9717911564fff13620cfd46b5dba561f3c0acdeb7263ca98bcff5330b9974ed3"
+    },
+    {
+     "n": 39,
+     "seconds": 208.24,
+     "reads_sha256": "0d21e7fcfb3ef2ccb479e6f98bc05522ae0047938b9bdcee822214884a87a6f5"
+    },
+    {
+     "n": 40,
+     "seconds": 236.08,
+     "reads_sha256": "78d262172d357186f2e55cec25606ed7c1b51e1579d62564d249d9af52a1719e"
+    },
+    {
+     "n": 41,
+     "seconds": 237.83,
+     "reads_sha256": "29fabe5cf9463859a4387a403b81c6699dabd7212a6806e2ba692e20b95a0c6c"
+    },
+    {
+     "n": 42,
+     "seconds": 266.4,
+     "reads_sha256": "ac71d82f11c3b091f563cc63329bf4c88186dc971fcb86fadad1d209c746f8a5"
+    },
+    {
+     "n": 43,
+     "seconds": 159.38,
+     "reads_sha256": "8ef4be5fdeb16e8ef81c9c0c4be6fbb95d6519886d6d7941001125c7a2700b4f"
+    },
+    {
+     "n": 44,
+     "seconds": 421.8,
+     "reads_sha256": "ff6876b20b31288491e45daf0352d977f9ff0ba68f5f5f934c89007a789bcfbf"
+    },
+    {
+     "n": 45,
+     "seconds": 57.84,
+     "reads_sha256": "907d52ad8f43a5a9f6803380f99949b335559e7cc728c1ff4d5b40d35c375616"
+    },
+    {
+     "n": 46,
+     "seconds": 273.95,
+     "reads_sha256": "0ced94baa2c36c9b2105261e621eee97f2bf5834f9ef74ff1f1b053bebfd8b02"
+    },
+    {
+     "n": 47,
+     "seconds": 70.27,
+     "reads_sha256": "0723ac217b4ef09e7b4a7d61fdc34aab9adc1497eea6f289e1a98a8b314fe689"
+    },
+    {
+     "n": 48,
+     "seconds": 391.59,
+     "reads_sha256": "839c7adff5585aa629a50bff1e20234444ebf25c45b0a80b41df486636e67211"
+    },
+    {
+     "n": 49,
+     "seconds": 386.0,
+     "reads_sha256": "32d09af9db45cc92852b817b9951bd4aede8d6ffc43febe9c68159d2843c17f1"
+    },
+    {
+     "n": 50,
+     "seconds": 453.58,
+     "reads_sha256": "a6de0188b8a8cf08315f6dbf3f4aa72a7f6d51f4d1e180782c7de246dcbdc045"
+    },
+    {
+     "n": 51,
+     "seconds": 601.49,
+     "reads_sha256": "a341f976e28e67cc82bfc2bd2a29323bd0c740d6e4a047075a9468c8737c3712"
+    },
+    {
+     "n": 52,
+     "seconds": 390.33,
+     "reads_sha256": "74cdd146ed120cca72bdbaa4534cb585cc19b1dd00cf41ea71ed16b066277c84"
+    }
+   ],
+   "whole": {
+    "seconds": 14495.528,
+    "bytes": 42165197,
+    "sha256": "5e04c4e3b0995a19998f83f6f3976aa49ea7905309f1d0c12780e2066982bb00",
+    "from": [
+     0,
+     182.277,
+     530.384,
+     801.39,
+     1078.251,
+     1367.282,
+     1640.102,
+     1999.309,
+     2235.039,
+     2483.794,
+     2698.144,
+     2955.911,
+     3130.08,
+     3387.359,
+     3619.998,
+     3834.335,
+     4073.93,
+     4349.647,
+     4568.251,
+     4756.291,
+     4948.953,
+     5112.147,
+     5408.167,
+     5807.98,
+     5933.443,
+     6332.663,
+     6617.111,
+     6883.003,
+     7077.673,
+     7434.718,
+     7658.654,
+     8067.934,
+     8568.209,
+     8838.349,
+     9120.374,
+     9359.077,
+     9762.128,
+     9989.755,
+     10340.739,
+     10548.981,
+     10785.061,
+     11022.886,
+     11289.29,
+     11448.667,
+     11870.468,
+     11928.309,
+     12202.263,
+     12272.537,
+     12664.129,
+     13050.125,
+     13503.703,
+     14105.196
+    ]
+   }
   }
  ]
 }
