@@ -1196,6 +1196,164 @@
      9645.616
     ]
    }
+  },
+  {
+   "id": "joshua",
+   "title": "Joshua",
+   "of": 24,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 207.49,
+     "reads_sha256": "d6278273cfe955ef550c2b0ed892f4d03c2291fb1c85e621e638f39bada295ee"
+    },
+    {
+     "n": 2,
+     "seconds": 271.35,
+     "reads_sha256": "4ee98d46459371d0e39d85dfa87d2203d9238757384ebb758b29f179a28a65eb"
+    },
+    {
+     "n": 3,
+     "seconds": 202.05,
+     "reads_sha256": "17d26d9a8074f76a196f759aa2eb2b0cb0ccf68c00cc20f390f5ca686ef666e5"
+    },
+    {
+     "n": 4,
+     "seconds": 261.07,
+     "reads_sha256": "e875fbdba3ece5f32c8d67101592f4c7fa96298edecbf8f78f0d0d55954c3999"
+    },
+    {
+     "n": 5,
+     "seconds": 182.51,
+     "reads_sha256": "261939aeab277755010c2a203600060ee25c80fe3ed0ed74b6e8b28affb88a56"
+    },
+    {
+     "n": 6,
+     "seconds": 318.77,
+     "reads_sha256": "0a45470166811be4e9ecd120f7517acec84b2ce6965ce12cd06fa6cc09f590fc"
+    },
+    {
+     "n": 7,
+     "seconds": 329.44,
+     "reads_sha256": "62b98733dc4b58bec8a591f5de7537d16483559c2002a7af7b81592d6d60e2ed"
+    },
+    {
+     "n": 8,
+     "seconds": 401.55,
+     "reads_sha256": "731a3bd708d369bc01601b5f9d9c18481df663d78cf8e788c8b264ce2b3c9319"
+    },
+    {
+     "n": 9,
+     "seconds": 291.55,
+     "reads_sha256": "c1bf59f6eeda0a99d64931f1987609b8267f24b64b5c41ab0f1cd94dcd3a205b"
+    },
+    {
+     "n": 10,
+     "seconds": 503.23,
+     "reads_sha256": "597eb5f42edcbfb8fd3020cc8940f310415859bc0598a9ce06bd5d49d15e8756"
+    },
+    {
+     "n": 11,
+     "seconds": 264.27,
+     "reads_sha256": "e8152ffee85c48ee9e6a7eaeadb9d03baac80f5d2b632d4caf24c0feb8256e39"
+    },
+    {
+     "n": 12,
+     "seconds": 180.26,
+     "reads_sha256": "540f8d416b829a8e6e2911aecb5db758e3ea20e59a4e8ee37d52ef56042c5520"
+    },
+    {
+     "n": 13,
+     "seconds": 307.54,
+     "reads_sha256": "04b315e8dd0080123ced856a6e546c08bef14264cd24123ee33f951a5089ccb8"
+    },
+    {
+     "n": 14,
+     "seconds": 180.49,
+     "reads_sha256": "309435b08a0a69060487921fdbd817afc58ffe1c912d2e7affa5eb007b750b2c"
+    },
+    {
+     "n": 15,
+     "seconds": 412.56,
+     "reads_sha256": "09dfc6348047a51f2ed7af6a3f9e18e6a958c536a36c6d0cc3695db916a3e6fc"
+    },
+    {
+     "n": 16,
+     "seconds": 90.39,
+     "reads_sha256": "742719f22fc9495e560e83d4699df2540a071225e85637a48b2b84254340d79c"
+    },
+    {
+     "n": 17,
+     "seconds": 225.73,
+     "reads_sha256": "3c960945c7a1ea650cf77165089b1be0aa441dd4c1376139fd97f016cc332168"
+    },
+    {
+     "n": 18,
+     "seconds": 282.25,
+     "reads_sha256": "20fead76d7fed280dfd0e6f3cc57389a3bae0943bf0ea487a3437feb66064731"
+    },
+    {
+     "n": 19,
+     "seconds": 375.9,
+     "reads_sha256": "e90f8c63e4c95bd187c44ecfe4f8d6c3466de88d77ac5d6e4d2cb56ecd753ff0"
+    },
+    {
+     "n": 20,
+     "seconds": 107.78,
+     "reads_sha256": "38ddda85eac62e3020c9a678a32bd0f8a03e2be9898a108c9aa1279967fbcca7"
+    },
+    {
+     "n": 21,
+     "seconds": 407.15,
+     "reads_sha256": "7be103d4db6339846a7d5683ccf150aeee68cf1de3e1d5d30273c36431750718"
+    },
+    {
+     "n": 22,
+     "seconds": 448.95,
+     "reads_sha256": "da7d54ca8f1a48a844ec94369f43c31a4d16556af889c983b05af5a52b94e7b3"
+    },
+    {
+     "n": 23,
+     "seconds": 205.91,
+     "reads_sha256": "c0d06f9ba14b640eb2566d9fd48e2a66c16e750ae9574f01bae6c9a43f26d4c6"
+    },
+    {
+     "n": 24,
+     "seconds": 390.23,
+     "reads_sha256": "fa068c9f4bae0055b42d4896ee0d4a8ad1579ee2f5910d24029a1607147e0703"
+    }
+   ],
+   "whole": {
+    "seconds": 6848.411,
+    "bytes": 19922570,
+    "sha256": "18cebcc477f30ac9edaee2e3c1a3781b7804fb1231fd0daf40ff92ef478beed2",
+    "from": [
+     0,
+     207.495,
+     478.844,
+     680.895,
+     941.967,
+     1124.481,
+     1443.249,
+     1772.685,
+     2174.231,
+     2465.782,
+     2969.008,
+     3233.282,
+     3413.543,
+     3721.083,
+     3901.57,
+     4314.127,
+     4404.517,
+     4630.247,
+     4912.495,
+     5288.393,
+     5396.172,
+     5803.318,
+     6252.269,
+     6458.183
+    ]
+   }
   }
  ]
 }
